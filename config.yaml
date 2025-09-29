@@ -1,0 +1,94 @@
+# Customer Support Chatbot Configuration
+
+# Application settings
+app:
+  name: "Customer Support Chatbot"
+  version: "0.1.0"
+  host: "0.0.0.0"
+  port: 7860
+  share: false
+  debug: false
+
+# Model settings
+model:
+  type: "base"  # Options: base, peft, adapter, lora
+  name: "distilgpt2"  # Default small model for testing
+  max_length: 100
+  temperature: 0.7
+  top_p: 0.9
+  top_k: 50
+  num_beams: 1
+  no_repeat_ngram_size: 3
+
+# Fine-tuning settings
+finetuning:
+  peft:
+    r: 8
+    lora_alpha: 16
+    lora_dropout: 0.05
+    target_modules: ["q_proj", "v_proj"]
+  adapter:
+    adapter_size: 64
+    adapter_dropout: 0.1
+  lora:
+    r: 8
+    alpha: 16
+    dropout: 0.05
+    target_modules: ["q_proj", "v_proj"]
+  training:
+    batch_size: 4
+    learning_rate: 5e-5
+    num_epochs: 3
+    warmup_steps: 100
+    weight_decay: 0.01
+    gradient_accumulation_steps: 4
+    evaluation_strategy: "steps"
+    eval_steps: 500
+    save_steps: 1000
+    logging_steps: 100
+
+# Prompt settings
+prompts:
+  system_message: "You are a helpful customer support assistant for a technology company. Your goal is to provide clear, concise, and accurate information to help customers with their issues."
+  few_shot:
+    examples:
+      - user: "How do I reset my password?"
+        assistant: "To reset your password, please follow these steps:\n1. Go to the login page\n2. Click on 'Forgot Password'\n3. Enter your email address\n4. Follow the instructions sent to your email"
+      - user: "My order hasn't arrived yet."
+        assistant: "I'm sorry to hear that your order hasn't arrived. To help you better, could you please provide your order number? This will allow me to check the status of your shipment."
+      - user: "How do I return a product?"
+        assistant: "To return a product, please follow these steps:\n1. Log into your account\n2. Go to 'Order History'\n3. Select the order with the item you want to return\n4. Click on 'Return Item'\n5. Follow the instructions to complete the return process\n\nPlease note that returns must be initiated within 30 days of delivery."
+  zero_shot:
+    instruction: "Answer the following customer support question clearly and helpfully."
+  chain_of_thought:
+    instruction: "Think through this customer support question step by step to provide the most helpful answer."
+  role_specific:
+    role: "customer_support_agent"
+    company_name: "TechCorp"
+    products:
+      - name: "SmartPhone X"
+        description: "Our flagship smartphone with advanced camera features."
+      - name: "Laptop Pro"
+        description: "High-performance laptop for professionals."
+      - name: "SmartWatch"
+        description: "Fitness and health tracking smartwatch."
+    policies:
+      return_period: "30 days"
+      warranty: "1 year limited warranty"
+      support_hours: "Monday to Friday, 9 AM to 5 PM EST"
+
+# Data settings
+data:
+  train_path: "data/raw/customer_support_train.json"
+  eval_path: "data/raw/customer_support_eval.json"
+  test_path: "data/raw/customer_support_test.json"
+  processed_dir: "data/processed"
+  finetuned_dir: "data/finetuned"
+
+# Logging settings
+logging:
+  level: "INFO"
+  file: "logs/chatbot.log"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  max_size: 10485760  # 10MB
+  backup_count: 5

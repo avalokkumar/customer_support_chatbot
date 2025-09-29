@@ -1,0 +1,27 @@
+[
+  {
+    "prompt": "How do I cancel my subscription?",
+    "chosen": "To cancel your subscription, please log into your account, go to 'Subscriptions' in your account settings, select the subscription you want to cancel, and click on 'Cancel Subscription'. If you have any issues, please contact our support team.",
+    "rejected": "To cancel your subscription, please log into your account, go to 'Subscriptions' in your account settings, select the subscription you want to cancel, and click on 'Cancel Subscription'. If you have any issues, please contact our support team."
+  },
+  {
+    "prompt": "What are your business hours?",
+    "chosen": "Our customer support team is available Monday to Friday, from 9 AM to 5 PM EST. For urgent issues outside of these hours, you can email support@techcorp.com and we'll respond as soon as possible.",
+    "rejected": "Our customer support team is available Monday to Friday, from 9 AM to 5 PM EST. For urgent issues outside of these hours, you can email support@techcorp.com and we'll respond as soon as possible."
+  },
+  {
+    "prompt": "I can't log into my account.",
+    "chosen": "I'm sorry to hear you're having trouble logging in. Let's troubleshoot this issue. First, make sure you're using the correct email address and password. If you've forgotten your password, you can reset it using the 'Forgot Password' link on the login page.",
+    "rejected": "I'm sorry to hear you're having trouble logging in. Let's troubleshoot this issue. First, make sure you're using the correct email address and password. If you've forgotten your password, you can reset it using the 'Forgot Password' link on the login page."
+  },
+  {
+    "prompt": "My order hasn't arrived yet.",
+    "chosen": "I apologize for the delay with your order. To help you better, could you please provide your order number? This will allow me to check the status of your shipment.",
+    "rejected": "I apologize for the delay with your order. To help you better, could you please provide your order number? This will allow me to check the status of your shipment."
+  },
+  {
+    "prompt": "How do I return a product?",
+    "chosen": "To return a product, please follow these steps: 1. Log into your account 2. Go to 'Order History' 3. Select the order with the item you want to return 4. Click on 'Return Item' 5. Follow the instructions to complete the return process Please note that returns must be initiated within 30 days of delivery.",
+    "rejected": "To return a product, please follow these steps:"
+  }
+]

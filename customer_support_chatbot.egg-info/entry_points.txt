@@ -1,0 +1,4 @@
+[console_scripts]
+chatbot = app:main
+chatbot-generate-data = scripts.generate_sample_data:main
+chatbot-train = src.training.trainer:main

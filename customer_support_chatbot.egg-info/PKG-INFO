@@ -1,0 +1,43 @@
+Metadata-Version: 2.4
+Name: customer_support_chatbot
+Version: 0.1.0
+Summary: A chatbot for customer support that demonstrates adaptation techniques for LLMs
+Author: AI Engineer
+Author-email: ai@example.com
+License: MIT
+Classifier: Development Status :: 3 - Alpha
+Classifier: Intended Audience :: Developers
+Classifier: Intended Audience :: Science/Research
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.8
+Classifier: Programming Language :: Python :: 3.9
+Classifier: Topic :: Scientific/Engineering :: Artificial Intelligence
+Requires-Python: >=3.8
+License-File: LICENSE
+Requires-Dist: torch>=2.0.0
+Requires-Dist: transformers>=4.30.0
+Requires-Dist: peft>=0.4.0
+Requires-Dist: datasets>=2.12.0
+Requires-Dist: gradio>=3.30.0
+Requires-Dist: numpy>=1.24.0
+Requires-Dist: pandas>=2.0.0
+Requires-Dist: matplotlib>=3.7.0
+Requires-Dist: scikit-learn>=1.2.0
+Requires-Dist: tqdm>=4.65.0
+Requires-Dist: pyyaml>=6.0
+Requires-Dist: tensorboard>=2.12.0
+Requires-Dist: wandb>=0.15.0
+Requires-Dist: accelerate>=0.20.0
+Requires-Dist: bitsandbytes>=0.40.0
+Requires-Dist: sentencepiece>=0.1.99
+Requires-Dist: protobuf>=3.20.0
+Requires-Dist: evaluate>=0.4.0
+Requires-Dist: adapter-transformers>=3.0.0
+Dynamic: author
+Dynamic: author-email
+Dynamic: classifier
+Dynamic: license
+Dynamic: license-file
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary

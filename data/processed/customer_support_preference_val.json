@@ -1,0 +1,27 @@
+[
+  {
+    "prompt": "My order hasn't arrived yet.",
+    "chosen": "I apologize for the delay with your order. To help you better, could you please provide your order number? This will allow me to check the status of your shipment.",
+    "rejected": "I apologize for the delay with your order. To help you better, could you please provide your order number? This will allow me to check the status of your shipment."
+  },
+  {
+    "prompt": "Can you help me troubleshoot my device?",
+    "chosen": "I'd be happy to help you troubleshoot your device. Could you please tell me what specific issues you're experiencing? Also, what model of device are you using?",
+    "rejected": "I'd be happy to help you troubleshoot your device. Could you please tell me what specific issues you're experiencing? Also, what model of device are you using?"
+  },
+  {
+    "prompt": "How do I track my order?",
+    "chosen": "You can track your order by logging into your account and going to 'Order History'. There, you'll find a 'Track' button next to your order. Alternatively, you can use the tracking number provided in your shipping confirmation email.",
+    "rejected": "You can track your order by logging into your account and going to 'Order History'. There, you'll find a 'Track' button next to your order. Alternatively, you can use the tracking number provided in your shipping confirmation email."
+  },
+  {
+    "prompt": "Can you help me troubleshoot my device?",
+    "chosen": "I'd be happy to help you troubleshoot your device. Could you please tell me what specific issues you're experiencing? Also, what model of device are you using?",
+    "rejected": "I'd be happy to help you troubleshoot your device. Could you please tell me what specific issues you're experiencing? Also, what model of device are you using?"
+  },
+  {
+    "prompt": "How do I track my order?",
+    "chosen": "You can track your order by logging into your account and going to 'Order History'. There, you'll find a 'Track' button next to your order. Alternatively, you can use the tracking number provided in your shipping confirmation email.",
+    "rejected": "You can track your order by logging into your account and going to 'Order History'. There, you'll find a 'Track' button next to your order. Alternatively, you can use the tracking number provided in your shipping confirmation email."
+  }
+]
